@@ -1,0 +1,11 @@
+﻿  Identification des projets ├á restaurer...
+  Tous les projets sont ├á jour pour la restauration.
+  GestionBudgetApp -> C:\Users\cedri\GestionBudgetAppAntigravity\bin\Debug\net48\GestionBudgetApp.exe
+
+La g├®n├®ration a r├®ussi.
+    0 Avertissement(s)
+    0 Erreur(s)
+
+Temps ├®coul├® 00:00:05.87
+
+Des mises ├á jour de la charge de travail sont disponibles. Ex├®cutez `dotnet workload list` pour plus dÔÇÖinformations.

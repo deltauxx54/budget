@@ -1,0 +1,13 @@
+﻿  Identification des projets ├á restaurer...
+  Tous les projets sont ├á jour pour la restauration.
+C:\Users\cedri\GestionBudgetAppAntigravity\FormBudget.cs(246,9): error CS1519: Invalid token '}' in a member declaration [C:\Users\cedri\GestionBudgetAppAntigravity\GestionBudgetApp.csproj]
+
+├ëCHEC de la build.
+
+C:\Users\cedri\GestionBudgetAppAntigravity\FormBudget.cs(246,9): error CS1519: Invalid token '}' in a member declaration [C:\Users\cedri\GestionBudgetAppAntigravity\GestionBudgetApp.csproj]
+    0 Avertissement(s)
+    1 Erreur(s)
+
+Temps ├®coul├® 00:00:02.41
+
+Des mises ├á jour de la charge de travail sont disponibles. Ex├®cutez `dotnet workload list` pour plus dÔÇÖinformations.
